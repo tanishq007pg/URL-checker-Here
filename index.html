@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL Check — Cyber Safety Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">↗</span> URL<span>Check</span></a>
+    <span class="tag">CYBER SAFETY PROJECT</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> THINK BEFORE YOU CLICK</div>
+      <h1>Is that link<br><em>really</em> trustworthy?</h1>
+      <p class="intro">A simple URL checker that looks for common address-format mistakes and explains what a website ending may mean.</p>
+
+      <div class="checker">
+        <label for="urlInput">PASTE A WEBSITE LINK</label>
+        <div class="input-row">
+          <input id="urlInput" type="text" placeholder="https://www.example.com" autocomplete="off">
+          <button id="checkBtn">Check link <span>→</span></button>
+        </div>
+        <p class="hint">Tip: Try changing <b>https</b> to <b>http</b>, or removing <b>www</b>.</p>
+        <div id="result" class="result hidden" aria-live="polite"></div>
+      </div>
+      <div class="hero-note"><span>✳</span> This tool checks URL format only. It cannot prove that a website is safe.</div>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel rules">
+        <div class="section-kicker">01 / WHAT WE CHECK</div>
+        <h2>Small details matter.</h2>
+        <div class="rule"><span class="rule-no">01</span><div><b>HTTPS</b><p>The address should begin with <code>https://</code>. A missing or different scheme gets a warning.</p></div></div>
+        <div class="rule"><span class="rule-no">02</span><div><b>Two slashes</b><p>After HTTPS, the two forward slashes <code>//</code> must be in the correct place.</p></div></div>
+        <div class="rule"><span class="rule-no">03</span><div><b>www</b><p>This project expects the exact prefix <code>www.</code> — not <code>ww.</code> or <code>w.</code>.</p></div></div>
+        <div class="rule"><span class="rule-no">04</span><div><b>Domain and ending</b><p>There should be at least two dots in the hostname, such as <code>www.example.com</code>.</p></div></div>
+      </article>
+
+      <article class="panel endings">
+        <div class="section-kicker">02 / WEBSITE ENDINGS</div>
+        <h2>What does the ending mean?</h2>
+        <div class="ending"><span class="ending-chip">.com</span><div><b>Commercial</b><p>Commonly used by businesses and commercial websites.</p></div></div>
+        <div class="ending"><span class="ending-chip">.org</span><div><b>Organisation</b><p>Often used by organisations, communities and non-profits.</p></div></div>
+        <div class="ending"><span class="ending-chip">.in</span><div><b>India</b><p>India's country-code domain ending. It does not mean “internet”.</p></div></div>
+        <div class="ending"><span class="ending-chip">.gov</span><div><b>Government</b><p>Reserved for eligible government use; rules vary by country.</p></div></div>
+        <p class="small-note">A domain ending is a clue, not a safety certificate. Fake sites can also use familiar-looking names.</p>
+      </article>
+    </section>
+
+    <section class="bottom-strip">
+      <div><div class="section-kicker">03 / REMEMBER</div><h2>Pause. Check. Then click.</h2></div>
+      <p>Look closely at the spelling of the domain, avoid unexpected links, and never enter passwords or payment details just because a URL looks correct.</p>
+    </section>
+  </main>
+  <footer>MADE FOR A CYBER SECURITY CLASS PROJECT <span>•</span> HTML / CSS / JAVASCRIPT</footer>
+  <script src="script.js"></script>
+</body>
+</html>
